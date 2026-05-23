@@ -1,0 +1,8 @@
+.metadata/
+bin/
+target/
+test-output/
+*.class
+.settings/
+.project
+.classpath

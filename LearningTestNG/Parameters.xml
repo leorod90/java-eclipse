@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Loan Department">
+  <test name="Parameters Test">
+	<parameter name="userName" value="ProSmart"/>
+	<parameter name="passWord" value="SmartQA"/>
+    <classes>
+      <class name="test.Day2"/>
+      <class name="test.Day3"/>
+    </classes>
+  </test> 
+</suite> 
